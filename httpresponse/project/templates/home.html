@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% load static %}
+
+
+{% block title %}
+ <title> home page </title>
+{% endblock title %}
+
+
+{% block css %}
+
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock css %}
+
+
+
+
+{% block content %}
+
+<h1 style="color: blue;">this is my home page </h1> 
+<h2 class="new">this is my home page</h2>
+<img src="{% static 'images/WIN_20230807_14_53_30_Pro.jpg' %}" alt="">
+
+{% endblock content %}

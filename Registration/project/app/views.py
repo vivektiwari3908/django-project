@@ -16,9 +16,19 @@ def registerdata(req):
 
 
 def stu_data(req):
-    data = Student.objects.all()
+#     data = Student.objects.all()
+#     print(data)
+#     return render(req,'data.html',{'key':data})
+
+    # data= Student.objects.get(id=1)
+    # data=Student.objects.first()
+    # data=Student.objects.last()
+    data=Student.objects.bulk_create([
+        Student(Name='Neeraj',Contact=123456789,Email='neeraj@gmail.com')
+    ])
     print(data)
     return render(req,'data.html',{'key':data})
+
 
 
 
